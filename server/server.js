@@ -10,6 +10,10 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(cors({credentials:true}));
 
+app.get('/',(req,res)=>{
+    res.send("the app is listening")
+})
+
 app.listen(port,()=>{
     console.log(`Server is Listening on the port ${port}`);
 });
